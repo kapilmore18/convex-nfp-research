@@ -1,0 +1,70 @@
+Engine features: {'version': 'V1 Enhanced 1.2', 'engines': {'geos': True, 'clipper2': False}, 'decomposers': ['bayazit', 'hm', 'triangulate'], 'union_modes': ['batch', 'tree', 'sequential'], 'scales': [100, 1000, 10000, 100000, 1000000], 'limits': {'vertices_per_polygon': 128, 'pair_sums': 4096, 'preview_sums': 120, 'concurrent_calculations': 1}, 'versions': {'python': '3.13.5', 'shapely': '2.1.2', 'pyclipr': None}, 'compiler_required': False, 'automatic_benchmarks': False, 'acceleration': ['exact partition certificate', 'prioritized reflex search', 'bulk GEOS input', 'exact translated templates', 'validated input reuse'], 'baseline_available': True}
+test_01_boundary_certificate_accepts_collinear_subdivisions (test_acceleration.AccelerationTests.test_01_boundary_certificate_accepts_collinear_subdivisions) ... ok
+test_02_certificate_rejects_equal_area_overlap_and_gap (test_acceleration.AccelerationTests.test_02_certificate_rejects_equal_area_overlap_and_gap) ... ok
+test_03_certificate_rejects_extra_component_and_wrong_orientation (test_acceleration.AccelerationTests.test_03_certificate_rejects_extra_component_and_wrong_orientation) ... ok
+test_04_convex_check_rejects_multiwinding_pentagram (test_acceleration.AccelerationTests.test_04_convex_check_rejects_multiwinding_pentagram) ... ok
+test_05_partitions_match_geos_on_seeded_shapes (test_acceleration.AccelerationTests.test_05_partitions_match_geos_on_seeded_shapes) ... ok
+test_06_reflex_priority_keeps_previous_diagonal_selection (test_acceleration.AccelerationTests.test_06_reflex_priority_keeps_previous_diagonal_selection) ... ok
+test_07_templates_equal_full_independent_pair_enumeration (test_acceleration.AccelerationTests.test_07_templates_equal_full_independent_pair_enumeration) ... ok
+test_08_rectangle_fast_path_is_exact_at_large_coordinates (test_acceleration.AccelerationTests.test_08_rectangle_fast_path_is_exact_at_large_coordinates) ... ok
+test_09_bulk_polygon_creation_preserves_ragged_rings (test_acceleration.AccelerationTests.test_09_bulk_polygon_creation_preserves_ragged_rings) ... ok
+test_10_input_validation_reuse_is_explicit (test_acceleration.AccelerationTests.test_10_input_validation_reuse_is_explicit) ... ok
+test_11_cached_input_does_not_accept_boolean_or_nonfinite_alias (test_acceleration.AccelerationTests.test_11_cached_input_does_not_accept_boolean_or_nonfinite_alias) ... ok
+test_12_cache_clear_removes_validation_and_preparation (test_acceleration.AccelerationTests.test_12_cache_clear_removes_validation_and_preparation) ... ok
+test_13_swapped_result_cache_all_quarter_turns_and_preview (test_acceleration.AccelerationTests.test_13_swapped_result_cache_all_quarter_turns_and_preview) ... ok
+test_14_selected_union_and_decomposition_are_not_substituted (test_acceleration.AccelerationTests.test_14_selected_union_and_decomposition_are_not_substituted) ... ok
+test_15_all_filters_and_scales_retain_geometry (test_acceleration.AccelerationTests.test_15_all_filters_and_scales_retain_geometry) ... ok
+test_16_hole_conversion_rejects_outside_hole (test_acceleration.AccelerationTests.test_16_hole_conversion_rejects_outside_hole) ... ok
+test_17_previous_snapshot_matches_delivered_hashes (test_acceleration.AccelerationTests.test_17_previous_snapshot_matches_delivered_hashes) ... ok
+test_18_matched_benchmark_disables_results_and_alternates (test_acceleration.AccelerationTests.test_18_matched_benchmark_disables_results_and_alternates) ... ok
+test_19_rectangles_report_real_shortcut (test_acceleration.AccelerationTests.test_19_rectangles_report_real_shortcut) ... ok
+test_20_bounded_input_cache (test_acceleration.AccelerationTests.test_20_bounded_input_cache) ... ok
+test_21_clipper_contour_orientation_at_large_coordinates (test_acceleration.AccelerationTests.test_21_clipper_contour_orientation_at_large_coordinates) ... ok
+test_22_previous_ui_and_dependency_contract_is_preserved (test_acceleration.AccelerationTests.test_22_previous_ui_and_dependency_contract_is_preserved) ... ok
+test_01_rectangle_known_answer (test_geometry.GeometryTests.test_01_rectangle_known_answer) ... ok
+test_02_partition_all_original_fixtures (test_geometry.GeometryTests.test_02_partition_all_original_fixtures) ... ok
+test_03_convex_primitive_independent_hull (test_geometry.GeometryTests.test_03_convex_primitive_independent_hull) ... ok
+test_04_all_decomposers_and_union_strategies (test_geometry.GeometryTests.test_04_all_decomposers_and_union_strategies) ... ok
+test_05_output_hole_regression (test_geometry.GeometryTests.test_05_output_hole_regression) ... ok
+test_06_reconstruct_nested_signed_rings (test_geometry.GeometryTests.test_06_reconstruct_nested_signed_rings) ... ok
+test_07_all_quarter_turns (test_geometry.GeometryTests.test_07_all_quarter_turns) ... ok
+test_08_reject_invalid_input (test_geometry.GeometryTests.test_08_reject_invalid_input) ... ok
+test_09_reject_unknown_configuration (test_geometry.GeometryTests.test_09_reject_unknown_configuration) ... ok
+test_10_no_silent_unavailable_backend (test_geometry.GeometryTests.test_10_no_silent_unavailable_backend) ... ok
+test_11_closed_reversed_collinear_input (test_geometry.GeometryTests.test_11_closed_reversed_collinear_input) ... ok
+test_12_real_filter_ablations (test_geometry.GeometryTests.test_12_real_filter_ablations) ... ok
+test_13_preparation_cache_translation_reuse (test_geometry.GeometryTests.test_13_preparation_cache_translation_reuse) ... ok
+test_14_result_cache_translation_and_rotation (test_geometry.GeometryTests.test_14_result_cache_translation_and_rotation) ... ok
+test_15_cache_is_bounded (test_geometry.GeometryTests.test_15_cache_is_bounded) ... ok
+test_16_preview_is_bounded (test_geometry.GeometryTests.test_16_preview_is_bounded) ... ok
+test_17_resource_limits (test_geometry.GeometryTests.test_17_resource_limits) ... ok
+test_18_random_partition_and_nfp (test_geometry.GeometryTests.test_18_random_partition_and_nfp) ... ok
+test_19_overlap_oracle (test_geometry.GeometryTests.test_19_overlap_oracle) ... ok
+test_20_swap_identity (test_geometry.GeometryTests.test_20_swap_identity) ... ok
+test_21_comparison_and_timing (test_geometry.GeometryTests.test_21_comparison_and_timing) ... ok
+test_22_clipper2_against_geos (test_geometry.GeometryTests.test_22_clipper2_against_geos) ... skipped 'Clipper2 wheel not installed; this is not a full two-engine pass.'
+test_23_original_style_block_is_preserved (test_geometry.GeometryTests.test_23_original_style_block_is_preserved) ... ok
+test_24_quantization_collapse_rejected (test_geometry.GeometryTests.test_24_quantization_collapse_rejected) ... ok
+test_01_local_ui_and_assets (test_server.ServerTests.test_01_local_ui_and_assets) ... ok
+test_02_presets_and_features (test_server.ServerTests.test_02_presets_and_features) ... ok
+test_03_actual_nfp (test_server.ServerTests.test_03_actual_nfp) ... ok
+test_04_bad_input_is_400 (test_server.ServerTests.test_04_bad_input_is_400) ... 127.0.0.1 - - [27/Sep/2026 02:44:41] "POST /api/nfp HTTP/1.1" 400 -
+ok
+test_05_one_calculation_at_a_time (test_server.ServerTests.test_05_one_calculation_at_a_time) ... 127.0.0.1 - - [27/Sep/2026 02:44:41] "POST /api/nfp HTTP/1.1" 429 -
+ok
+test_06_cross_origin_rejected (test_server.ServerTests.test_06_cross_origin_rejected) ... 127.0.0.1 - - [27/Sep/2026 02:44:41] "POST /api/nfp HTTP/1.1" 403 -
+127.0.0.1 - - [27/Sep/2026 02:44:41] "GET /api/health HTTP/1.1" 403 -
+ok
+test_07_content_type_and_missing_route (test_server.ServerTests.test_07_content_type_and_missing_route) ... 127.0.0.1 - - [27/Sep/2026 02:44:41] "POST /api/nfp HTTP/1.1" 415 -
+127.0.0.1 - - [27/Sep/2026 02:44:41] "GET /static/../../server.py HTTP/1.1" 404 -
+ok
+test_08_clear_and_compare (test_server.ServerTests.test_08_clear_and_compare) ... ok
+test_09_matched_backend_comparison_is_explicit (test_server.ServerTests.test_09_matched_backend_comparison_is_explicit) ... ok
+test_10_new_diagnostics_and_health_version (test_server.ServerTests.test_10_new_diagnostics_and_health_version) ... ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 2.193s
+
+OK (skipped=1)
+
+Some optional-engine tests were skipped; this is NOT full two-engine validation.

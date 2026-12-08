@@ -1,0 +1,72 @@
+H1 gear12 x gear8                        bayazit     batch      cold        23.308 ->     8.275 ms  2.82x
+H1 gear12 x gear8                        bayazit     batch      prepared     5.099 ->     3.591 ms  1.42x
+H1 gear12 x gear8                        bayazit     tree       cold        25.185 ->     8.729 ms  2.89x
+H1 gear12 x gear8                        bayazit     tree       prepared     6.721 ->     4.074 ms  1.65x
+H1 gear12 x gear8                        bayazit     sequential cold        26.635 ->    11.667 ms  2.28x
+H1 gear12 x gear8                        bayazit     sequential prepared     8.537 ->     7.025 ms  1.22x
+H1 gear12 x gear8                        hm          batch      cold         8.383 ->     6.279 ms  1.34x
+H1 gear12 x gear8                        hm          batch      prepared     5.091 ->     3.612 ms  1.41x
+H1 gear12 x gear8                        hm          tree       cold        10.055 ->     6.652 ms  1.51x
+H1 gear12 x gear8                        hm          tree       prepared     6.856 ->     4.103 ms  1.67x
+H1 gear12 x gear8                        hm          sequential cold        11.317 ->     9.261 ms  1.22x
+H1 gear12 x gear8                        hm          sequential prepared     8.132 ->     6.710 ms  1.21x
+H1 gear12 x gear8                        triangulate batch      cold        59.416 ->    45.088 ms  1.32x
+H1 gear12 x gear8                        triangulate batch      prepared    55.603 ->    43.418 ms  1.28x
+H1 gear12 x gear8                        triangulate tree       cold        77.307 ->    48.183 ms  1.60x
+H1 gear12 x gear8                        triangulate tree       prepared    74.229 ->    45.584 ms  1.63x
+H2 comb8 x comb5                         bayazit     batch      cold         7.775 ->     4.289 ms  1.81x
+H2 comb8 x comb5                         bayazit     batch      prepared     3.140 ->     2.295 ms  1.37x
+H2 comb8 x comb5                         bayazit     tree       cold         8.426 ->     4.070 ms  2.07x
+H2 comb8 x comb5                         bayazit     tree       prepared     3.718 ->     2.143 ms  1.74x
+H2 comb8 x comb5                         bayazit     sequential cold         8.080 ->     4.555 ms  1.77x
+H2 comb8 x comb5                         bayazit     sequential prepared     3.495 ->     2.647 ms  1.32x
+H2 comb8 x comb5                         hm          batch      cold         5.390 ->     4.102 ms  1.31x
+H2 comb8 x comb5                         hm          batch      prepared     3.147 ->     2.301 ms  1.37x
+H2 comb8 x comb5                         hm          tree       cold         5.944 ->     3.933 ms  1.51x
+H2 comb8 x comb5                         hm          tree       prepared     3.832 ->     2.206 ms  1.74x
+H2 comb8 x comb5                         hm          sequential cold         5.851 ->     4.467 ms  1.31x
+H2 comb8 x comb5                         hm          sequential prepared     3.481 ->     2.666 ms  1.31x
+H2 comb8 x comb5                         triangulate batch      cold        35.417 ->    27.362 ms  1.29x
+H2 comb8 x comb5                         triangulate batch      prepared    32.943 ->    26.610 ms  1.24x
+H2 comb8 x comb5                         triangulate tree       cold        42.997 ->    26.804 ms  1.60x
+H2 comb8 x comb5                         triangulate tree       prepared    40.807 ->    25.313 ms  1.61x
+H3 zigzag10 x gear10                     bayazit     batch      cold        16.593 ->     8.423 ms  1.97x
+H3 zigzag10 x gear10                     bayazit     batch      prepared     5.554 ->     4.034 ms  1.38x
+H3 zigzag10 x gear10                     bayazit     tree       cold        18.301 ->     8.425 ms  2.17x
+H3 zigzag10 x gear10                     bayazit     tree       prepared     7.025 ->     4.057 ms  1.73x
+H3 zigzag10 x gear10                     bayazit     sequential cold        19.186 ->    10.880 ms  1.76x
+H3 zigzag10 x gear10                     bayazit     sequential prepared     7.973 ->     6.467 ms  1.23x
+H3 zigzag10 x gear10                     hm          batch      cold         8.375 ->     6.180 ms  1.36x
+H3 zigzag10 x gear10                     hm          batch      prepared     5.746 ->     4.217 ms  1.36x
+H3 zigzag10 x gear10                     hm          tree       cold         9.691 ->     6.136 ms  1.58x
+H3 zigzag10 x gear10                     hm          tree       prepared     6.988 ->     4.131 ms  1.69x
+H3 zigzag10 x gear10                     hm          sequential cold        10.357 ->     7.905 ms  1.31x
+H3 zigzag10 x gear10                     hm          sequential prepared     7.377 ->     5.990 ms  1.23x
+H3 zigzag10 x gear10                     triangulate batch      cold        34.709 ->    26.129 ms  1.33x
+H3 zigzag10 x gear10                     triangulate batch      prepared    32.085 ->    24.804 ms  1.29x
+H3 zigzag10 x gear10                     triangulate tree       cold        45.981 ->    28.057 ms  1.64x
+H3 zigzag10 x gear10                     triangulate tree       prepared    43.644 ->    27.406 ms  1.59x
+H4 gear16 x comb6                        bayazit     batch      cold        38.897 ->    11.307 ms  3.44x
+H4 gear16 x comb6                        bayazit     batch      prepared     6.045 ->     4.474 ms  1.35x
+H4 gear16 x comb6                        bayazit     tree       cold        40.458 ->    11.643 ms  3.47x
+H4 gear16 x comb6                        bayazit     tree       prepared     7.600 ->     4.615 ms  1.65x
+H4 gear16 x comb6                        bayazit     sequential cold        41.759 ->    14.229 ms  2.93x
+H4 gear16 x comb6                        bayazit     sequential prepared     9.133 ->     7.496 ms  1.22x
+H4 gear16 x comb6                        hm          batch      cold         9.725 ->     7.487 ms  1.30x
+H4 gear16 x comb6                        hm          batch      prepared     6.114 ->     4.529 ms  1.35x
+H4 gear16 x comb6                        hm          tree       cold        11.204 ->     7.600 ms  1.47x
+H4 gear16 x comb6                        hm          tree       prepared     7.565 ->     4.582 ms  1.65x
+H4 gear16 x comb6                        hm          sequential cold        11.236 ->     9.064 ms  1.24x
+H4 gear16 x comb6                        hm          sequential prepared     7.625 ->     6.086 ms  1.25x
+H4 gear16 x comb6                        triangulate batch      cold        67.626 ->    50.351 ms  1.34x
+H4 gear16 x comb6                        triangulate batch      prepared    63.802 ->    48.563 ms  1.31x
+H4 gear16 x comb6                        triangulate tree       cold        88.981 ->    52.707 ms  1.69x
+H4 gear16 x comb6                        triangulate tree       prepared    84.513 ->    51.006 ms  1.66x
+{
+  "comparisons": 64,
+  "geometry_agreement": 64,
+  "observed_faster": 64,
+  "min_ratio": 1.2119100064088988,
+  "max_ratio": 3.4747937974270915,
+  "median_ratio": 1.4471140678115715
+}

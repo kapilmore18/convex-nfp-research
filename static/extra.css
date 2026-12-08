@@ -1,0 +1,27 @@
+/* V1's original style block is preserved verbatim; these extend its controls. */
+.canvas-panel{max-width:100%}
+canvas{max-width:100%;height:auto;touch-action:none}
+button:disabled{cursor:default;opacity:.55}
+button[aria-pressed="true"]{outline:2px solid var(--nfp);outline-offset:1px}
+[hidden]{display:none!important}
+.canvas-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.canvas-tools button{width:auto;font-size:12px;padding:4px 8px}
+label.inline{display:flex;align-items:center;gap:5px;text-transform:none;letter-spacing:0;margin:8px 0;font-size:12px}
+.canvas-tools label.inline{margin:0}
+input[type="checkbox"]{accent-color:var(--nfp);margin:0}
+input[type="number"],textarea{font:inherit;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:120px;font-size:12px;line-height:1.4}
+summary{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);cursor:pointer;font-weight:600}
+.shape-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.shape-grid h2{font-size:13px;font-weight:600;margin:10px 0 0}
+.shape-editor .dimensions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.error{color:#a82619!important}
+#status{max-width:720px;min-height:17px}
+#compareBtn{margin-top:10px}
+#comparison{max-width:720px;overflow:auto}
+#comparison th{text-align:left;font-size:11px;color:var(--muted);font-weight:normal;padding:5px}
+#comparison td{padding:5px;font-size:11.5px}
+#comparison tr:not(:last-child){border-bottom:1px solid var(--line)}
+#comparison td:last-child{text-align:left}
+@media(max-width:1125px){.wrap{gap:12px}.side{width:min(100%,752px);flex:1 1 330px}.canvas-panel{flex:1 1 720px}canvas{width:100%}}
+@media(max-width:620px){.shape-grid{grid-template-columns:1fr}.wrap{padding:10px}header{padding:12px}h1 span{display:block;font-size:12px}}

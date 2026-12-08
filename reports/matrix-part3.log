@@ -1,0 +1,92 @@
+holdout radial 8 x 7                     bayazit     batch      cold         0.881 ->     0.653 ms  1.35x
+holdout radial 8 x 7                     bayazit     batch      prepared     0.393 ->     0.242 ms  1.62x
+holdout radial 8 x 7                     bayazit     tree       cold         0.957 ->     0.658 ms  1.45x
+holdout radial 8 x 7                     bayazit     tree       prepared     0.426 ->     0.273 ms  1.56x
+holdout radial 8 x 7                     bayazit     sequential cold         0.927 ->     0.646 ms  1.43x
+holdout radial 8 x 7                     bayazit     sequential prepared     0.411 ->     0.251 ms  1.63x
+holdout radial 8 x 7                     hm          batch      cold         1.321 ->     0.949 ms  1.39x
+holdout radial 8 x 7                     hm          batch      prepared     0.542 ->     0.382 ms  1.42x
+holdout radial 8 x 7                     hm          tree       cold         1.314 ->     0.935 ms  1.40x
+holdout radial 8 x 7                     hm          tree       prepared     0.699 ->     0.444 ms  1.58x
+holdout radial 8 x 7                     hm          sequential cold         1.208 ->     0.949 ms  1.27x
+holdout radial 8 x 7                     hm          sequential prepared     0.583 ->     0.405 ms  1.44x
+holdout radial 8 x 7                     triangulate batch      cold         1.953 ->     1.370 ms  1.43x
+holdout radial 8 x 7                     triangulate batch      prepared     1.253 ->     0.873 ms  1.43x
+holdout radial 8 x 7                     triangulate tree       cold         2.130 ->     1.280 ms  1.66x
+holdout radial 8 x 7                     triangulate tree       prepared     1.594 ->     0.875 ms  1.82x
+holdout radial 8 x 7                     triangulate sequential cold         1.931 ->     1.299 ms  1.49x
+holdout radial 8 x 7                     triangulate sequential prepared     1.241 ->     0.823 ms  1.51x
+holdout radial 12 x 9                    bayazit     batch      cold         1.466 ->     1.029 ms  1.43x
+holdout radial 12 x 9                    bayazit     batch      prepared     0.587 ->     0.378 ms  1.56x
+holdout radial 12 x 9                    bayazit     tree       cold         1.610 ->     1.058 ms  1.52x
+holdout radial 12 x 9                    bayazit     tree       prepared     0.749 ->     0.453 ms  1.65x
+holdout radial 12 x 9                    bayazit     sequential cold         1.503 ->     1.081 ms  1.39x
+holdout radial 12 x 9                    bayazit     sequential prepared     0.658 ->     0.445 ms  1.48x
+holdout radial 12 x 9                    hm          batch      cold         1.587 ->     1.267 ms  1.25x
+holdout radial 12 x 9                    hm          batch      prepared     0.749 ->     0.493 ms  1.52x
+holdout radial 12 x 9                    hm          tree       cold         1.699 ->     1.307 ms  1.30x
+holdout radial 12 x 9                    hm          tree       prepared     0.890 ->     0.541 ms  1.65x
+holdout radial 12 x 9                    hm          sequential cold         1.596 ->     1.277 ms  1.25x
+holdout radial 12 x 9                    hm          sequential prepared     0.779 ->     0.535 ms  1.46x
+holdout radial 12 x 9                    triangulate batch      cold         3.791 ->     2.658 ms  1.43x
+holdout radial 12 x 9                    triangulate batch      prepared     2.904 ->     2.137 ms  1.36x
+holdout radial 12 x 9                    triangulate tree       cold         4.357 ->     2.617 ms  1.67x
+holdout radial 12 x 9                    triangulate tree       prepared     3.651 ->     2.192 ms  1.67x
+holdout radial 12 x 9                    triangulate sequential cold         3.497 ->     2.413 ms  1.45x
+holdout radial 12 x 9                    triangulate sequential prepared     2.606 ->     1.808 ms  1.44x
+holdout radial 20 x 13                   bayazit     batch      cold         3.470 ->     2.173 ms  1.60x
+holdout radial 20 x 13                   bayazit     batch      prepared     1.647 ->     1.164 ms  1.42x
+holdout radial 20 x 13                   bayazit     tree       cold         3.730 ->     2.200 ms  1.70x
+holdout radial 20 x 13                   bayazit     tree       prepared     1.914 ->     1.158 ms  1.65x
+holdout radial 20 x 13                   bayazit     sequential cold         3.477 ->     2.196 ms  1.58x
+holdout radial 20 x 13                   bayazit     sequential prepared     1.634 ->     1.172 ms  1.39x
+holdout radial 20 x 13                   hm          batch      cold         3.291 ->     2.453 ms  1.34x
+holdout radial 20 x 13                   hm          batch      prepared     1.964 ->     1.426 ms  1.38x
+holdout radial 20 x 13                   hm          tree       cold         3.668 ->     2.489 ms  1.47x
+holdout radial 20 x 13                   hm          tree       prepared     2.364 ->     1.434 ms  1.65x
+holdout radial 20 x 13                   hm          sequential cold         3.382 ->     2.568 ms  1.32x
+holdout radial 20 x 13                   hm          sequential prepared     2.051 ->     1.515 ms  1.35x
+holdout radial 20 x 13                   triangulate batch      cold         9.010 ->     6.448 ms  1.40x
+holdout radial 20 x 13                   triangulate batch      prepared     7.632 ->     5.687 ms  1.34x
+holdout radial 20 x 13                   triangulate tree       cold        11.279 ->     6.693 ms  1.69x
+holdout radial 20 x 13                   triangulate tree       prepared    10.018 ->     5.929 ms  1.69x
+holdout radial 20 x 13                   triangulate sequential cold         8.850 ->     6.271 ms  1.41x
+holdout radial 20 x 13                   triangulate sequential prepared     7.366 ->     5.414 ms  1.36x
+holdout radial 32 x 19                   bayazit     batch      cold         7.823 ->     4.512 ms  1.73x
+holdout radial 32 x 19                   bayazit     batch      prepared     3.250 ->     2.373 ms  1.37x
+holdout radial 32 x 19                   bayazit     tree       cold         8.540 ->     4.669 ms  1.83x
+holdout radial 32 x 19                   bayazit     tree       prepared     4.229 ->     2.560 ms  1.65x
+holdout radial 32 x 19                   bayazit     sequential cold         8.074 ->     4.775 ms  1.69x
+holdout radial 32 x 19                   bayazit     sequential prepared     3.571 ->     2.512 ms  1.42x
+holdout radial 32 x 19                   hm          batch      cold         6.167 ->     4.602 ms  1.34x
+holdout radial 32 x 19                   hm          batch      prepared     4.309 ->     3.283 ms  1.31x
+holdout radial 32 x 19                   hm          tree       cold        11.136 ->     6.863 ms  1.62x
+holdout radial 32 x 19                   hm          tree       prepared     5.342 ->     3.252 ms  1.64x
+holdout radial 32 x 19                   hm          sequential cold         6.398 ->     4.862 ms  1.32x
+holdout radial 32 x 19                   hm          sequential prepared     4.320 ->     3.283 ms  1.32x
+holdout radial 32 x 19                   triangulate batch      cold        23.272 ->    17.166 ms  1.36x
+holdout radial 32 x 19                   triangulate batch      prepared    21.677 ->    16.201 ms  1.34x
+holdout radial 32 x 19                   triangulate tree       cold        29.280 ->    17.640 ms  1.66x
+holdout radial 32 x 19                   triangulate tree       prepared    26.837 ->    16.234 ms  1.65x
+holdout radial 48 x 27                   bayazit     batch      cold        20.260 ->    12.251 ms  1.65x
+holdout radial 48 x 27                   bayazit     batch      prepared    10.763 ->     8.042 ms  1.34x
+holdout radial 48 x 27                   bayazit     tree       cold        23.546 ->    12.688 ms  1.86x
+holdout radial 48 x 27                   bayazit     tree       prepared    13.702 ->     8.839 ms  1.55x
+holdout radial 48 x 27                   bayazit     sequential cold        22.991 ->    14.670 ms  1.57x
+holdout radial 48 x 27                   bayazit     sequential prepared    13.273 ->    10.826 ms  1.23x
+holdout radial 48 x 27                   hm          batch      cold        13.899 ->    10.350 ms  1.34x
+holdout radial 48 x 27                   hm          batch      prepared    10.924 ->     8.201 ms  1.33x
+holdout radial 48 x 27                   hm          tree       cold        17.416 ->    11.195 ms  1.56x
+holdout radial 48 x 27                   hm          tree       prepared    14.391 ->     8.999 ms  1.60x
+holdout radial 48 x 27                   triangulate batch      cold        49.623 ->    37.965 ms  1.31x
+holdout radial 48 x 27                   triangulate batch      prepared    46.900 ->    36.978 ms  1.27x
+holdout radial 48 x 27                   triangulate tree       cold        63.156 ->    38.824 ms  1.63x
+holdout radial 48 x 27                   triangulate tree       prepared    60.035 ->    37.157 ms  1.62x
+{
+  "comparisons": 84,
+  "geometry_agreement": 84,
+  "observed_faster": 84,
+  "min_ratio": 1.2260777568991974,
+  "max_ratio": 1.8557060193082744,
+  "median_ratio": 1.4516076169215535
+}

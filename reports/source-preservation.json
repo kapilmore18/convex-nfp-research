@@ -1,0 +1,108 @@
+{
+  "source": "nfp_prototype.zip",
+  "unchanged_original_files": 17,
+  "files": [
+    {
+      "path": "requirements.txt",
+      "bytes": 39,
+      "sha256": "eb22c42344e4dbd056332088a905a6490463781a8f7f29aa10da2d13e5a42835",
+      "unchanged": true
+    },
+    {
+      "path": "esicup.py",
+      "bytes": 3338,
+      "sha256": "416a89e1cf1ce59113939b1a9db5083fc4ce7c72d1133fca881e158f037e188c",
+      "unchanged": true
+    },
+    {
+      "path": "instances.py",
+      "bytes": 4114,
+      "sha256": "063cce1d5dfb286ae9e587e7ac580a07998c73fbf08dceafee8cc4c13d053c15",
+      "unchanged": true
+    },
+    {
+      "path": "static/index.html",
+      "bytes": 9131,
+      "sha256": "a0a5aa3adc97f3bda84b751a975cb44a7de3975fc73fca4004659216ae6387a5",
+      "unchanged": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 7139,
+      "sha256": "4c917813f6f477747dfa7972ba21a51690e242780cd17d8046ef78df2357ad3e",
+      "unchanged": true
+    },
+    {
+      "path": "bench.py",
+      "bytes": 11517,
+      "sha256": "c7db67d80f087d824a374990b65aae8b9ef7a62a1d4ac80f021663c7610e5c3a",
+      "unchanged": true
+    },
+    {
+      "path": "regimes.py",
+      "bytes": 3178,
+      "sha256": "35c972d21ceb6902125852ec3c2e7203c4b766791292e5cdba566e1f9d20882d",
+      "unchanged": true
+    },
+    {
+      "path": "run_phase1.py",
+      "bytes": 7780,
+      "sha256": "e56d73672b8d4dfb4aabf5742e0f09d4d97da3c052fc9fed60bcffce46369306",
+      "unchanged": true
+    },
+    {
+      "path": "decomp.py",
+      "bytes": 3950,
+      "sha256": "37c0c5440b5764647a1bf8f981535304a5d2fc153765793e91b56afea9827506",
+      "unchanged": true
+    },
+    {
+      "path": "nfp.py",
+      "bytes": 7679,
+      "sha256": "a34bd8167ea1ba6096f76f24956a23a15638a071923a64df7be149ddecd66fd9",
+      "unchanged": true
+    },
+    {
+      "path": "gallery.png",
+      "bytes": 95301,
+      "sha256": "6225d1d1576217ce45e1964dc4963f83a227e612460996962a1ece7cc33dac3d",
+      "unchanged": true
+    },
+    {
+      "path": "spike.py",
+      "bytes": 7130,
+      "sha256": "a6bc94502c3d9b8cbfd710059417b34ca2bbd613b5c70585a735bb1df3502594",
+      "unchanged": true
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 503,
+      "sha256": "c46b56d87a9d918d7b4d099736e431bf1a3dae3757111bb6532ba35d90d02335",
+      "unchanged": true
+    },
+    {
+      "path": "synth.py",
+      "bytes": 2216,
+      "sha256": "dc946be1bb843da985d7a41c8b6cc6d691d710504f5ade9d246b9168d43a22cc",
+      "unchanged": true
+    },
+    {
+      "path": "server.py",
+      "bytes": 3476,
+      "sha256": "da3bd0a4ae0351e6c2a5602288bbfec17d2015614442fb982c3c1b98adbc9f69",
+      "unchanged": true
+    },
+    {
+      "path": "geom.py",
+      "bytes": 10052,
+      "sha256": "eb63b0da0a0eb079c608f57ae18fe10076c51913c9132cd5a6e5cf0373adab9c",
+      "unchanged": true
+    },
+    {
+      "path": "backends.py",
+      "bytes": 6422,
+      "sha256": "fdb0301372e092ea354f667d13eafdd40be1f6a5bfa47321ece45f2f86fc5d47",
+      "unchanged": true
+    }
+  ]
+}

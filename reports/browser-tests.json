@@ -1,0 +1,22 @@
+{
+  "mode": "inline browser with real HTTP bridge",
+  "checks": [
+    "Presets and algorithm menus load without an automatic computation",
+    "Explicit compute produces one request and restores controls",
+    "Backend diagnostics show checked-input reuse while still calculating a fresh NFP",
+    "Rotation invalidates stale metrics; B and its pieces use rotated coordinates",
+    "All nine independent shape generators are valid and do not calculate automatically",
+    "Custom drawing keeps a stable camera and closes correctly",
+    "Dragging a rotated B vertex edits the underlying shape and clears stale output",
+    "Crossed polygon is rejected with an inline error and recoverable controls",
+    "Output hole, pair-sum overlay, tree union and honestly labelled cache hit",
+    "JSON/PNG exports, JSON import and browser-storage error handling",
+    "Explicit three-method comparison shows geometric agreement",
+    "Explicit previous/enhanced comparison uses selected settings and disables result caches",
+    "UI fits a narrower display without horizontal page overflow",
+    "No uncaught JavaScript errors"
+  ],
+  "count": 14,
+  "uncaught_errors": [],
+  "persistent_browser_storage_tested": false
+}

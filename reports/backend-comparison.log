@@ -1,0 +1,364 @@
+I1 convex x convex                       bayazit     batch      cold         0.231 ->     0.223 ms  1.03x
+I1 convex x convex                       bayazit     batch      prepared     0.184 ->     0.076 ms  2.41x
+I1 convex x convex                       bayazit     tree       cold         0.219 ->     0.187 ms  1.17x
+I1 convex x convex                       bayazit     tree       prepared     0.180 ->     0.074 ms  2.41x
+I1 convex x convex                       bayazit     sequential cold         0.226 ->     0.183 ms  1.23x
+I1 convex x convex                       bayazit     sequential prepared     0.180 ->     0.078 ms  2.32x
+I1 convex x convex                       hm          batch      cold         0.252 ->     0.192 ms  1.31x
+I1 convex x convex                       hm          batch      prepared     0.193 ->     0.081 ms  2.39x
+I1 convex x convex                       hm          tree       cold         0.223 ->     0.198 ms  1.13x
+I1 convex x convex                       hm          tree       prepared     0.184 ->     0.070 ms  2.64x
+I1 convex x convex                       hm          sequential cold         0.221 ->     0.195 ms  1.14x
+I1 convex x convex                       hm          sequential prepared     0.179 ->     0.070 ms  2.55x
+I1 convex x convex                       triangulate batch      cold         0.242 ->     0.192 ms  1.26x
+I1 convex x convex                       triangulate batch      prepared     0.175 ->     0.072 ms  2.43x
+I1 convex x convex                       triangulate tree       cold         0.250 ->     0.194 ms  1.29x
+I1 convex x convex                       triangulate tree       prepared     0.175 ->     0.075 ms  2.33x
+I1 convex x convex                       triangulate sequential cold         0.221 ->     0.186 ms  1.19x
+I1 convex x convex                       triangulate sequential prepared     0.178 ->     0.070 ms  2.52x
+I2 concave x convex                      bayazit     batch      cold         0.662 ->     0.539 ms  1.23x
+I2 concave x convex                      bayazit     batch      prepared     0.317 ->     0.185 ms  1.71x
+I2 concave x convex                      bayazit     tree       cold         0.701 ->     0.578 ms  1.21x
+I2 concave x convex                      bayazit     tree       prepared     0.361 ->     0.226 ms  1.60x
+I2 concave x convex                      bayazit     sequential cold         0.673 ->     0.555 ms  1.21x
+I2 concave x convex                      bayazit     sequential prepared     0.324 ->     0.188 ms  1.73x
+I2 concave x convex                      hm          batch      cold         0.665 ->     0.532 ms  1.25x
+I2 concave x convex                      hm          batch      prepared     0.304 ->     0.202 ms  1.50x
+I2 concave x convex                      hm          tree       cold         0.695 ->     0.578 ms  1.20x
+I2 concave x convex                      hm          tree       prepared     0.359 ->     0.223 ms  1.61x
+I2 concave x convex                      hm          sequential cold         0.654 ->     0.527 ms  1.24x
+I2 concave x convex                      hm          sequential prepared     0.322 ->     0.189 ms  1.71x
+I2 concave x convex                      triangulate batch      cold         0.833 ->     0.626 ms  1.33x
+I2 concave x convex                      triangulate batch      prepared     0.442 ->     0.296 ms  1.49x
+I2 concave x convex                      triangulate tree       cold         0.884 ->     0.640 ms  1.38x
+I2 concave x convex                      triangulate tree       prepared     0.518 ->     0.319 ms  1.63x
+I2 concave x convex                      triangulate sequential cold         0.838 ->     0.636 ms  1.32x
+I2 concave x convex                      triangulate sequential prepared     0.462 ->     0.327 ms  1.41x
+I3 concave x concave                     bayazit     batch      cold         1.273 ->     0.960 ms  1.33x
+I3 concave x concave                     bayazit     batch      prepared     0.598 ->     0.400 ms  1.49x
+I3 concave x concave                     bayazit     tree       cold         1.345 ->     0.976 ms  1.38x
+I3 concave x concave                     bayazit     tree       prepared     0.738 ->     0.430 ms  1.72x
+I3 concave x concave                     bayazit     sequential cold         1.254 ->     0.935 ms  1.34x
+I3 concave x concave                     bayazit     sequential prepared     0.634 ->     0.439 ms  1.44x
+I3 concave x concave                     hm          batch      cold         1.284 ->     0.969 ms  1.32x
+I3 concave x concave                     hm          batch      prepared     0.622 ->     0.381 ms  1.63x
+I3 concave x concave                     hm          tree       cold         1.401 ->     0.997 ms  1.41x
+I3 concave x concave                     hm          tree       prepared     0.715 ->     0.423 ms  1.69x
+I3 concave x concave                     hm          sequential cold         1.286 ->     0.958 ms  1.34x
+I3 concave x concave                     hm          sequential prepared     0.601 ->     0.404 ms  1.49x
+I3 concave x concave                     triangulate batch      cold         2.390 ->     1.677 ms  1.43x
+I3 concave x concave                     triangulate batch      prepared     1.656 ->     1.210 ms  1.37x
+I3 concave x concave                     triangulate tree       cold         2.695 ->     1.632 ms  1.65x
+I3 concave x concave                     triangulate tree       prepared     1.974 ->     1.196 ms  1.65x
+I3 concave x concave                     triangulate sequential cold         2.373 ->     1.675 ms  1.42x
+I3 concave x concave                     triangulate sequential prepared     1.687 ->     1.219 ms  1.38x
+I4 hi-reflex x convex                    bayazit     batch      cold         2.009 ->     1.168 ms  1.72x
+I4 hi-reflex x convex                    bayazit     batch      prepared     0.563 ->     0.360 ms  1.56x
+I4 hi-reflex x convex                    bayazit     tree       cold         2.088 ->     1.180 ms  1.77x
+I4 hi-reflex x convex                    bayazit     tree       prepared     0.633 ->     0.390 ms  1.62x
+I4 hi-reflex x convex                    bayazit     sequential cold         2.021 ->     1.160 ms  1.74x
+I4 hi-reflex x convex                    bayazit     sequential prepared     0.540 ->     0.362 ms  1.49x
+I4 hi-reflex x convex                    hm          batch      cold         1.521 ->     1.225 ms  1.24x
+I4 hi-reflex x convex                    hm          batch      prepared     0.551 ->     0.356 ms  1.55x
+I4 hi-reflex x convex                    hm          tree       cold         1.615 ->     1.245 ms  1.30x
+I4 hi-reflex x convex                    hm          tree       prepared     0.626 ->     0.378 ms  1.65x
+I4 hi-reflex x convex                    hm          sequential cold         1.534 ->     1.214 ms  1.26x
+I4 hi-reflex x convex                    hm          sequential prepared     0.545 ->     0.368 ms  1.48x
+I4 hi-reflex x convex                    triangulate batch      cold         2.117 ->     1.362 ms  1.55x
+I4 hi-reflex x convex                    triangulate batch      prepared     1.090 ->     0.763 ms  1.43x
+I4 hi-reflex x convex                    triangulate tree       cold         2.377 ->     1.410 ms  1.68x
+I4 hi-reflex x convex                    triangulate tree       prepared     1.345 ->     0.804 ms  1.67x
+I4 hi-reflex x convex                    triangulate sequential cold         2.214 ->     1.453 ms  1.52x
+I4 hi-reflex x convex                    triangulate sequential prepared     1.158 ->     0.832 ms  1.39x
+I5 hi-reflex x hi-reflex                 bayazit     batch      cold         9.440 ->     3.974 ms  2.38x
+I5 hi-reflex x hi-reflex                 bayazit     batch      prepared     2.387 ->     1.708 ms  1.40x
+I5 hi-reflex x hi-reflex                 bayazit     tree       cold         9.904 ->     4.081 ms  2.43x
+I5 hi-reflex x hi-reflex                 bayazit     tree       prepared     2.928 ->     1.764 ms  1.66x
+I5 hi-reflex x hi-reflex                 bayazit     sequential cold        10.243 ->     4.691 ms  2.18x
+I5 hi-reflex x hi-reflex                 bayazit     sequential prepared     3.058 ->     2.395 ms  1.28x
+I5 hi-reflex x hi-reflex                 hm          batch      cold         4.428 ->     3.446 ms  1.29x
+I5 hi-reflex x hi-reflex                 hm          batch      prepared     2.388 ->     1.710 ms  1.40x
+I5 hi-reflex x hi-reflex                 hm          tree       cold         4.983 ->     3.480 ms  1.43x
+I5 hi-reflex x hi-reflex                 hm          tree       prepared     2.969 ->     1.753 ms  1.69x
+I5 hi-reflex x hi-reflex                 hm          sequential cold         5.010 ->     3.961 ms  1.26x
+I5 hi-reflex x hi-reflex                 hm          sequential prepared     2.928 ->     2.240 ms  1.31x
+I5 hi-reflex x hi-reflex                 triangulate batch      cold        20.265 ->    14.789 ms  1.37x
+I5 hi-reflex x hi-reflex                 triangulate batch      prepared    18.084 ->    13.707 ms  1.32x
+I5 hi-reflex x hi-reflex                 triangulate tree       cold        27.343 ->    15.963 ms  1.71x
+I5 hi-reflex x hi-reflex                 triangulate tree       prepared    24.481 ->    14.825 ms  1.65x
+{
+  "comparisons": 88,
+  "geometry_agreement": 88,
+  "observed_faster": 88,
+  "min_ratio": 1.0324834712785775,
+  "max_ratio": 2.6413177610455385,
+  "median_ratio": 1.4616947144114771
+}
+
+H1 gear12 x gear8                        bayazit     batch      cold        23.308 ->     8.275 ms  2.82x
+H1 gear12 x gear8                        bayazit     batch      prepared     5.099 ->     3.591 ms  1.42x
+H1 gear12 x gear8                        bayazit     tree       cold        25.185 ->     8.729 ms  2.89x
+H1 gear12 x gear8                        bayazit     tree       prepared     6.721 ->     4.074 ms  1.65x
+H1 gear12 x gear8                        bayazit     sequential cold        26.635 ->    11.667 ms  2.28x
+H1 gear12 x gear8                        bayazit     sequential prepared     8.537 ->     7.025 ms  1.22x
+H1 gear12 x gear8                        hm          batch      cold         8.383 ->     6.279 ms  1.34x
+H1 gear12 x gear8                        hm          batch      prepared     5.091 ->     3.612 ms  1.41x
+H1 gear12 x gear8                        hm          tree       cold        10.055 ->     6.652 ms  1.51x
+H1 gear12 x gear8                        hm          tree       prepared     6.856 ->     4.103 ms  1.67x
+H1 gear12 x gear8                        hm          sequential cold        11.317 ->     9.261 ms  1.22x
+H1 gear12 x gear8                        hm          sequential prepared     8.132 ->     6.710 ms  1.21x
+H1 gear12 x gear8                        triangulate batch      cold        59.416 ->    45.088 ms  1.32x
+H1 gear12 x gear8                        triangulate batch      prepared    55.603 ->    43.418 ms  1.28x
+H1 gear12 x gear8                        triangulate tree       cold        77.307 ->    48.183 ms  1.60x
+H1 gear12 x gear8                        triangulate tree       prepared    74.229 ->    45.584 ms  1.63x
+H2 comb8 x comb5                         bayazit     batch      cold         7.775 ->     4.289 ms  1.81x
+H2 comb8 x comb5                         bayazit     batch      prepared     3.140 ->     2.295 ms  1.37x
+H2 comb8 x comb5                         bayazit     tree       cold         8.426 ->     4.070 ms  2.07x
+H2 comb8 x comb5                         bayazit     tree       prepared     3.718 ->     2.143 ms  1.74x
+H2 comb8 x comb5                         bayazit     sequential cold         8.080 ->     4.555 ms  1.77x
+H2 comb8 x comb5                         bayazit     sequential prepared     3.495 ->     2.647 ms  1.32x
+H2 comb8 x comb5                         hm          batch      cold         5.390 ->     4.102 ms  1.31x
+H2 comb8 x comb5                         hm          batch      prepared     3.147 ->     2.301 ms  1.37x
+H2 comb8 x comb5                         hm          tree       cold         5.944 ->     3.933 ms  1.51x
+H2 comb8 x comb5                         hm          tree       prepared     3.832 ->     2.206 ms  1.74x
+H2 comb8 x comb5                         hm          sequential cold         5.851 ->     4.467 ms  1.31x
+H2 comb8 x comb5                         hm          sequential prepared     3.481 ->     2.666 ms  1.31x
+H2 comb8 x comb5                         triangulate batch      cold        35.417 ->    27.362 ms  1.29x
+H2 comb8 x comb5                         triangulate batch      prepared    32.943 ->    26.610 ms  1.24x
+H2 comb8 x comb5                         triangulate tree       cold        42.997 ->    26.804 ms  1.60x
+H2 comb8 x comb5                         triangulate tree       prepared    40.807 ->    25.313 ms  1.61x
+H3 zigzag10 x gear10                     bayazit     batch      cold        16.593 ->     8.423 ms  1.97x
+H3 zigzag10 x gear10                     bayazit     batch      prepared     5.554 ->     4.034 ms  1.38x
+H3 zigzag10 x gear10                     bayazit     tree       cold        18.301 ->     8.425 ms  2.17x
+H3 zigzag10 x gear10                     bayazit     tree       prepared     7.025 ->     4.057 ms  1.73x
+H3 zigzag10 x gear10                     bayazit     sequential cold        19.186 ->    10.880 ms  1.76x
+H3 zigzag10 x gear10                     bayazit     sequential prepared     7.973 ->     6.467 ms  1.23x
+H3 zigzag10 x gear10                     hm          batch      cold         8.375 ->     6.180 ms  1.36x
+H3 zigzag10 x gear10                     hm          batch      prepared     5.746 ->     4.217 ms  1.36x
+H3 zigzag10 x gear10                     hm          tree       cold         9.691 ->     6.136 ms  1.58x
+H3 zigzag10 x gear10                     hm          tree       prepared     6.988 ->     4.131 ms  1.69x
+H3 zigzag10 x gear10                     hm          sequential cold        10.357 ->     7.905 ms  1.31x
+H3 zigzag10 x gear10                     hm          sequential prepared     7.377 ->     5.990 ms  1.23x
+H3 zigzag10 x gear10                     triangulate batch      cold        34.709 ->    26.129 ms  1.33x
+H3 zigzag10 x gear10                     triangulate batch      prepared    32.085 ->    24.804 ms  1.29x
+H3 zigzag10 x gear10                     triangulate tree       cold        45.981 ->    28.057 ms  1.64x
+H3 zigzag10 x gear10                     triangulate tree       prepared    43.644 ->    27.406 ms  1.59x
+H4 gear16 x comb6                        bayazit     batch      cold        38.897 ->    11.307 ms  3.44x
+H4 gear16 x comb6                        bayazit     batch      prepared     6.045 ->     4.474 ms  1.35x
+H4 gear16 x comb6                        bayazit     tree       cold        40.458 ->    11.643 ms  3.47x
+H4 gear16 x comb6                        bayazit     tree       prepared     7.600 ->     4.615 ms  1.65x
+H4 gear16 x comb6                        bayazit     sequential cold        41.759 ->    14.229 ms  2.93x
+H4 gear16 x comb6                        bayazit     sequential prepared     9.133 ->     7.496 ms  1.22x
+H4 gear16 x comb6                        hm          batch      cold         9.725 ->     7.487 ms  1.30x
+H4 gear16 x comb6                        hm          batch      prepared     6.114 ->     4.529 ms  1.35x
+H4 gear16 x comb6                        hm          tree       cold        11.204 ->     7.600 ms  1.47x
+H4 gear16 x comb6                        hm          tree       prepared     7.565 ->     4.582 ms  1.65x
+H4 gear16 x comb6                        hm          sequential cold        11.236 ->     9.064 ms  1.24x
+H4 gear16 x comb6                        hm          sequential prepared     7.625 ->     6.086 ms  1.25x
+H4 gear16 x comb6                        triangulate batch      cold        67.626 ->    50.351 ms  1.34x
+H4 gear16 x comb6                        triangulate batch      prepared    63.802 ->    48.563 ms  1.31x
+H4 gear16 x comb6                        triangulate tree       cold        88.981 ->    52.707 ms  1.69x
+H4 gear16 x comb6                        triangulate tree       prepared    84.513 ->    51.006 ms  1.66x
+{
+  "comparisons": 64,
+  "geometry_agreement": 64,
+  "observed_faster": 64,
+  "min_ratio": 1.2119100064088988,
+  "max_ratio": 3.4747937974270915,
+  "median_ratio": 1.4471140678115715
+}
+
+holdout radial 8 x 7                     bayazit     batch      cold         0.881 ->     0.653 ms  1.35x
+holdout radial 8 x 7                     bayazit     batch      prepared     0.393 ->     0.242 ms  1.62x
+holdout radial 8 x 7                     bayazit     tree       cold         0.957 ->     0.658 ms  1.45x
+holdout radial 8 x 7                     bayazit     tree       prepared     0.426 ->     0.273 ms  1.56x
+holdout radial 8 x 7                     bayazit     sequential cold         0.927 ->     0.646 ms  1.43x
+holdout radial 8 x 7                     bayazit     sequential prepared     0.411 ->     0.251 ms  1.63x
+holdout radial 8 x 7                     hm          batch      cold         1.321 ->     0.949 ms  1.39x
+holdout radial 8 x 7                     hm          batch      prepared     0.542 ->     0.382 ms  1.42x
+holdout radial 8 x 7                     hm          tree       cold         1.314 ->     0.935 ms  1.40x
+holdout radial 8 x 7                     hm          tree       prepared     0.699 ->     0.444 ms  1.58x
+holdout radial 8 x 7                     hm          sequential cold         1.208 ->     0.949 ms  1.27x
+holdout radial 8 x 7                     hm          sequential prepared     0.583 ->     0.405 ms  1.44x
+holdout radial 8 x 7                     triangulate batch      cold         1.953 ->     1.370 ms  1.43x
+holdout radial 8 x 7                     triangulate batch      prepared     1.253 ->     0.873 ms  1.43x
+holdout radial 8 x 7                     triangulate tree       cold         2.130 ->     1.280 ms  1.66x
+holdout radial 8 x 7                     triangulate tree       prepared     1.594 ->     0.875 ms  1.82x
+holdout radial 8 x 7                     triangulate sequential cold         1.931 ->     1.299 ms  1.49x
+holdout radial 8 x 7                     triangulate sequential prepared     1.241 ->     0.823 ms  1.51x
+holdout radial 12 x 9                    bayazit     batch      cold         1.466 ->     1.029 ms  1.43x
+holdout radial 12 x 9                    bayazit     batch      prepared     0.587 ->     0.378 ms  1.56x
+holdout radial 12 x 9                    bayazit     tree       cold         1.610 ->     1.058 ms  1.52x
+holdout radial 12 x 9                    bayazit     tree       prepared     0.749 ->     0.453 ms  1.65x
+holdout radial 12 x 9                    bayazit     sequential cold         1.503 ->     1.081 ms  1.39x
+holdout radial 12 x 9                    bayazit     sequential prepared     0.658 ->     0.445 ms  1.48x
+holdout radial 12 x 9                    hm          batch      cold         1.587 ->     1.267 ms  1.25x
+holdout radial 12 x 9                    hm          batch      prepared     0.749 ->     0.493 ms  1.52x
+holdout radial 12 x 9                    hm          tree       cold         1.699 ->     1.307 ms  1.30x
+holdout radial 12 x 9                    hm          tree       prepared     0.890 ->     0.541 ms  1.65x
+holdout radial 12 x 9                    hm          sequential cold         1.596 ->     1.277 ms  1.25x
+holdout radial 12 x 9                    hm          sequential prepared     0.779 ->     0.535 ms  1.46x
+holdout radial 12 x 9                    triangulate batch      cold         3.791 ->     2.658 ms  1.43x
+holdout radial 12 x 9                    triangulate batch      prepared     2.904 ->     2.137 ms  1.36x
+holdout radial 12 x 9                    triangulate tree       cold         4.357 ->     2.617 ms  1.67x
+holdout radial 12 x 9                    triangulate tree       prepared     3.651 ->     2.192 ms  1.67x
+holdout radial 12 x 9                    triangulate sequential cold         3.497 ->     2.413 ms  1.45x
+holdout radial 12 x 9                    triangulate sequential prepared     2.606 ->     1.808 ms  1.44x
+holdout radial 20 x 13                   bayazit     batch      cold         3.470 ->     2.173 ms  1.60x
+holdout radial 20 x 13                   bayazit     batch      prepared     1.647 ->     1.164 ms  1.42x
+holdout radial 20 x 13                   bayazit     tree       cold         3.730 ->     2.200 ms  1.70x
+holdout radial 20 x 13                   bayazit     tree       prepared     1.914 ->     1.158 ms  1.65x
+holdout radial 20 x 13                   bayazit     sequential cold         3.477 ->     2.196 ms  1.58x
+holdout radial 20 x 13                   bayazit     sequential prepared     1.634 ->     1.172 ms  1.39x
+holdout radial 20 x 13                   hm          batch      cold         3.291 ->     2.453 ms  1.34x
+holdout radial 20 x 13                   hm          batch      prepared     1.964 ->     1.426 ms  1.38x
+holdout radial 20 x 13                   hm          tree       cold         3.668 ->     2.489 ms  1.47x
+holdout radial 20 x 13                   hm          tree       prepared     2.364 ->     1.434 ms  1.65x
+holdout radial 20 x 13                   hm          sequential cold         3.382 ->     2.568 ms  1.32x
+holdout radial 20 x 13                   hm          sequential prepared     2.051 ->     1.515 ms  1.35x
+holdout radial 20 x 13                   triangulate batch      cold         9.010 ->     6.448 ms  1.40x
+holdout radial 20 x 13                   triangulate batch      prepared     7.632 ->     5.687 ms  1.34x
+holdout radial 20 x 13                   triangulate tree       cold        11.279 ->     6.693 ms  1.69x
+holdout radial 20 x 13                   triangulate tree       prepared    10.018 ->     5.929 ms  1.69x
+holdout radial 20 x 13                   triangulate sequential cold         8.850 ->     6.271 ms  1.41x
+holdout radial 20 x 13                   triangulate sequential prepared     7.366 ->     5.414 ms  1.36x
+holdout radial 32 x 19                   bayazit     batch      cold         7.823 ->     4.512 ms  1.73x
+holdout radial 32 x 19                   bayazit     batch      prepared     3.250 ->     2.373 ms  1.37x
+holdout radial 32 x 19                   bayazit     tree       cold         8.540 ->     4.669 ms  1.83x
+holdout radial 32 x 19                   bayazit     tree       prepared     4.229 ->     2.560 ms  1.65x
+holdout radial 32 x 19                   bayazit     sequential cold         8.074 ->     4.775 ms  1.69x
+holdout radial 32 x 19                   bayazit     sequential prepared     3.571 ->     2.512 ms  1.42x
+holdout radial 32 x 19                   hm          batch      cold         6.167 ->     4.602 ms  1.34x
+holdout radial 32 x 19                   hm          batch      prepared     4.309 ->     3.283 ms  1.31x
+holdout radial 32 x 19                   hm          tree       cold        11.136 ->     6.863 ms  1.62x
+holdout radial 32 x 19                   hm          tree       prepared     5.342 ->     3.252 ms  1.64x
+holdout radial 32 x 19                   hm          sequential cold         6.398 ->     4.862 ms  1.32x
+holdout radial 32 x 19                   hm          sequential prepared     4.320 ->     3.283 ms  1.32x
+holdout radial 32 x 19                   triangulate batch      cold        23.272 ->    17.166 ms  1.36x
+holdout radial 32 x 19                   triangulate batch      prepared    21.677 ->    16.201 ms  1.34x
+holdout radial 32 x 19                   triangulate tree       cold        29.280 ->    17.640 ms  1.66x
+holdout radial 32 x 19                   triangulate tree       prepared    26.837 ->    16.234 ms  1.65x
+holdout radial 48 x 27                   bayazit     batch      cold        20.260 ->    12.251 ms  1.65x
+holdout radial 48 x 27                   bayazit     batch      prepared    10.763 ->     8.042 ms  1.34x
+holdout radial 48 x 27                   bayazit     tree       cold        23.546 ->    12.688 ms  1.86x
+holdout radial 48 x 27                   bayazit     tree       prepared    13.702 ->     8.839 ms  1.55x
+holdout radial 48 x 27                   bayazit     sequential cold        22.991 ->    14.670 ms  1.57x
+holdout radial 48 x 27                   bayazit     sequential prepared    13.273 ->    10.826 ms  1.23x
+holdout radial 48 x 27                   hm          batch      cold        13.899 ->    10.350 ms  1.34x
+holdout radial 48 x 27                   hm          batch      prepared    10.924 ->     8.201 ms  1.33x
+holdout radial 48 x 27                   hm          tree       cold        17.416 ->    11.195 ms  1.56x
+holdout radial 48 x 27                   hm          tree       prepared    14.391 ->     8.999 ms  1.60x
+holdout radial 48 x 27                   triangulate batch      cold        49.623 ->    37.965 ms  1.31x
+holdout radial 48 x 27                   triangulate batch      prepared    46.900 ->    36.978 ms  1.27x
+holdout radial 48 x 27                   triangulate tree       cold        63.156 ->    38.824 ms  1.63x
+holdout radial 48 x 27                   triangulate tree       prepared    60.035 ->    37.157 ms  1.62x
+{
+  "comparisons": 84,
+  "geometry_agreement": 84,
+  "observed_faster": 84,
+  "min_ratio": 1.2260777568991974,
+  "max_ratio": 1.8557060193082744,
+  "median_ratio": 1.4516076169215535
+}
+
+holdout radial 64 x 35                   bayazit     batch      cold        42.779 ->    26.990 ms  1.58x
+holdout radial 64 x 35                   bayazit     batch      prepared    24.998 ->    18.853 ms  1.33x
+holdout radial 64 x 35                   bayazit     tree       cold        52.218 ->    29.711 ms  1.76x
+holdout radial 64 x 35                   bayazit     tree       prepared    33.457 ->    21.547 ms  1.55x
+holdout radial 64 x 35                   hm          batch      cold        28.657 ->    21.544 ms  1.33x
+holdout radial 64 x 35                   hm          batch      prepared    24.247 ->    18.444 ms  1.31x
+holdout radial 64 x 35                   hm          tree       cold        36.477 ->    23.331 ms  1.56x
+holdout radial 64 x 35                   hm          tree       prepared    31.532 ->    20.134 ms  1.57x
+holdout radial 64 x 35                   triangulate batch      cold        90.946 ->    68.651 ms  1.32x
+holdout radial 64 x 35                   triangulate batch      prepared    86.739 ->    67.083 ms  1.29x
+holdout radial 64 x 35                   triangulate tree       cold       121.434 ->    73.973 ms  1.64x
+holdout radial 64 x 35                   triangulate tree       prepared   114.873 ->    71.836 ms  1.60x
+holdout 128-vertex x rectangle           bayazit     batch      cold       121.515 ->    34.791 ms  3.49x
+holdout 128-vertex x rectangle           bayazit     batch      prepared     3.383 ->     2.299 ms  1.47x
+holdout 128-vertex x rectangle           bayazit     tree       cold       122.032 ->    34.868 ms  3.50x
+holdout 128-vertex x rectangle           bayazit     tree       prepared     4.275 ->     2.456 ms  1.74x
+holdout 128-vertex x rectangle           bayazit     sequential cold       122.060 ->    35.744 ms  3.41x
+holdout 128-vertex x rectangle           bayazit     sequential prepared     4.488 ->     3.423 ms  1.31x
+holdout 128-vertex x rectangle           hm          batch      cold         9.338 ->     5.936 ms  1.57x
+holdout 128-vertex x rectangle           hm          batch      prepared     3.258 ->     2.149 ms  1.52x
+holdout 128-vertex x rectangle           hm          tree       cold        10.292 ->     6.153 ms  1.67x
+holdout 128-vertex x rectangle           hm          tree       prepared     4.081 ->     2.335 ms  1.75x
+holdout 128-vertex x rectangle           hm          sequential cold        10.999 ->     7.657 ms  1.44x
+holdout 128-vertex x rectangle           hm          sequential prepared     4.954 ->     3.885 ms  1.28x
+holdout 128-vertex x rectangle           triangulate batch      cold        11.209 ->     6.075 ms  1.85x
+holdout 128-vertex x rectangle           triangulate batch      prepared     5.162 ->     3.510 ms  1.47x
+holdout 128-vertex x rectangle           triangulate tree       cold        12.728 ->     6.273 ms  2.03x
+holdout 128-vertex x rectangle           triangulate tree       prepared     6.812 ->     3.777 ms  1.80x
+holdout 128-vertex x rectangle           triangulate sequential cold        13.877 ->     8.665 ms  1.60x
+holdout 128-vertex x rectangle           triangulate sequential prepared     7.745 ->     6.075 ms  1.27x
+{
+  "comparisons": 30,
+  "geometry_agreement": 30,
+  "observed_faster": 30,
+  "min_ratio": 1.2748535239627952,
+  "max_ratio": 3.499845832166885,
+  "median_ratio": 1.5696087361273217
+}
+
+holdout thin L x tiny rectangle          bayazit     batch      cold         0.521 ->     0.418 ms  1.25x
+holdout thin L x tiny rectangle          bayazit     batch      prepared     0.270 ->     0.155 ms  1.74x
+holdout thin L x tiny rectangle          bayazit     tree       cold         0.536 ->     0.452 ms  1.19x
+holdout thin L x tiny rectangle          bayazit     tree       prepared     0.294 ->     0.187 ms  1.57x
+holdout thin L x tiny rectangle          bayazit     sequential cold         0.494 ->     0.393 ms  1.26x
+holdout thin L x tiny rectangle          bayazit     sequential prepared     0.273 ->     0.151 ms  1.81x
+holdout thin L x tiny rectangle          hm          batch      cold         0.546 ->     0.429 ms  1.27x
+holdout thin L x tiny rectangle          hm          batch      prepared     0.267 ->     0.161 ms  1.66x
+holdout thin L x tiny rectangle          hm          tree       cold         0.565 ->     0.456 ms  1.24x
+holdout thin L x tiny rectangle          hm          tree       prepared     0.300 ->     0.191 ms  1.57x
+holdout thin L x tiny rectangle          hm          sequential cold         0.525 ->     0.409 ms  1.29x
+holdout thin L x tiny rectangle          hm          sequential prepared     0.257 ->     0.153 ms  1.68x
+holdout thin L x tiny rectangle          triangulate batch      cold         0.648 ->     0.521 ms  1.24x
+holdout thin L x tiny rectangle          triangulate batch      prepared     0.369 ->     0.264 ms  1.40x
+holdout thin L x tiny rectangle          triangulate tree       cold         0.690 ->     0.525 ms  1.32x
+holdout thin L x tiny rectangle          triangulate tree       prepared     0.395 ->     0.272 ms  1.45x
+holdout thin L x tiny rectangle          triangulate sequential cold         0.644 ->     0.511 ms  1.26x
+holdout thin L x tiny rectangle          triangulate sequential prepared     0.366 ->     0.271 ms  1.35x
+holdout output-hole regression           bayazit     batch      cold         1.076 ->     0.924 ms  1.16x
+holdout output-hole regression           bayazit     batch      prepared     0.486 ->     0.317 ms  1.53x
+holdout output-hole regression           bayazit     tree       cold         1.138 ->     0.994 ms  1.15x
+holdout output-hole regression           bayazit     tree       prepared     0.546 ->     0.339 ms  1.61x
+holdout output-hole regression           bayazit     sequential cold         1.152 ->     0.908 ms  1.27x
+holdout output-hole regression           bayazit     sequential prepared     0.475 ->     0.334 ms  1.42x
+holdout output-hole regression           hm          batch      cold         0.988 ->     0.799 ms  1.24x
+holdout output-hole regression           hm          batch      prepared     0.462 ->     0.308 ms  1.50x
+holdout output-hole regression           hm          tree       cold         1.034 ->     0.821 ms  1.26x
+holdout output-hole regression           hm          tree       prepared     0.542 ->     0.339 ms  1.60x
+holdout output-hole regression           hm          sequential cold         0.986 ->     0.825 ms  1.20x
+holdout output-hole regression           hm          sequential prepared     0.463 ->     0.321 ms  1.44x
+holdout output-hole regression           triangulate batch      cold         1.238 ->     0.899 ms  1.38x
+holdout output-hole regression           triangulate batch      prepared     0.667 ->     0.455 ms  1.47x
+holdout output-hole regression           triangulate tree       cold         1.378 ->     0.908 ms  1.52x
+holdout output-hole regression           triangulate tree       prepared     0.830 ->     0.523 ms  1.59x
+holdout output-hole regression           triangulate sequential cold         1.329 ->     0.988 ms  1.35x
+holdout output-hole regression           triangulate sequential prepared     0.751 ->     0.533 ms  1.41x
+holdout shifted radial pair              bayazit     batch      cold         3.555 ->     2.218 ms  1.60x
+holdout shifted radial pair              bayazit     batch      prepared     1.589 ->     1.139 ms  1.40x
+holdout shifted radial pair              bayazit     tree       cold         3.754 ->     2.221 ms  1.69x
+holdout shifted radial pair              bayazit     tree       prepared     1.864 ->     1.176 ms  1.58x
+holdout shifted radial pair              bayazit     sequential cold         3.468 ->     2.216 ms  1.57x
+holdout shifted radial pair              bayazit     sequential prepared     1.626 ->     1.187 ms  1.37x
+holdout shifted radial pair              hm          batch      cold         3.288 ->     2.451 ms  1.34x
+holdout shifted radial pair              hm          batch      prepared     1.990 ->     1.424 ms  1.40x
+holdout shifted radial pair              hm          tree       cold         3.685 ->     2.468 ms  1.49x
+holdout shifted radial pair              hm          tree       prepared     2.348 ->     1.445 ms  1.62x
+holdout shifted radial pair              hm          sequential cold         3.379 ->     2.587 ms  1.31x
+holdout shifted radial pair              hm          sequential prepared     2.078 ->     1.553 ms  1.34x
+holdout shifted radial pair              triangulate batch      cold         9.034 ->     6.444 ms  1.40x
+holdout shifted radial pair              triangulate batch      prepared     7.833 ->     5.688 ms  1.38x
+holdout shifted radial pair              triangulate tree       cold        11.387 ->     6.681 ms  1.70x
+holdout shifted radial pair              triangulate tree       prepared     9.941 ->     5.907 ms  1.68x
+holdout shifted radial pair              triangulate sequential cold         8.727 ->     6.218 ms  1.40x
+holdout shifted radial pair              triangulate sequential prepared     7.454 ->     5.480 ms  1.36x
+{
+  "comparisons": 54,
+  "geometry_agreement": 54,
+  "observed_faster": 54,
+  "min_ratio": 1.145536915504979,
+  "max_ratio": 1.806587518185279,
+  "median_ratio": 1.399528663641929
+}

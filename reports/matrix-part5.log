@@ -1,0 +1,62 @@
+holdout thin L x tiny rectangle          bayazit     batch      cold         0.521 ->     0.418 ms  1.25x
+holdout thin L x tiny rectangle          bayazit     batch      prepared     0.270 ->     0.155 ms  1.74x
+holdout thin L x tiny rectangle          bayazit     tree       cold         0.536 ->     0.452 ms  1.19x
+holdout thin L x tiny rectangle          bayazit     tree       prepared     0.294 ->     0.187 ms  1.57x
+holdout thin L x tiny rectangle          bayazit     sequential cold         0.494 ->     0.393 ms  1.26x
+holdout thin L x tiny rectangle          bayazit     sequential prepared     0.273 ->     0.151 ms  1.81x
+holdout thin L x tiny rectangle          hm          batch      cold         0.546 ->     0.429 ms  1.27x
+holdout thin L x tiny rectangle          hm          batch      prepared     0.267 ->     0.161 ms  1.66x
+holdout thin L x tiny rectangle          hm          tree       cold         0.565 ->     0.456 ms  1.24x
+holdout thin L x tiny rectangle          hm          tree       prepared     0.300 ->     0.191 ms  1.57x
+holdout thin L x tiny rectangle          hm          sequential cold         0.525 ->     0.409 ms  1.29x
+holdout thin L x tiny rectangle          hm          sequential prepared     0.257 ->     0.153 ms  1.68x
+holdout thin L x tiny rectangle          triangulate batch      cold         0.648 ->     0.521 ms  1.24x
+holdout thin L x tiny rectangle          triangulate batch      prepared     0.369 ->     0.264 ms  1.40x
+holdout thin L x tiny rectangle          triangulate tree       cold         0.690 ->     0.525 ms  1.32x
+holdout thin L x tiny rectangle          triangulate tree       prepared     0.395 ->     0.272 ms  1.45x
+holdout thin L x tiny rectangle          triangulate sequential cold         0.644 ->     0.511 ms  1.26x
+holdout thin L x tiny rectangle          triangulate sequential prepared     0.366 ->     0.271 ms  1.35x
+holdout output-hole regression           bayazit     batch      cold         1.076 ->     0.924 ms  1.16x
+holdout output-hole regression           bayazit     batch      prepared     0.486 ->     0.317 ms  1.53x
+holdout output-hole regression           bayazit     tree       cold         1.138 ->     0.994 ms  1.15x
+holdout output-hole regression           bayazit     tree       prepared     0.546 ->     0.339 ms  1.61x
+holdout output-hole regression           bayazit     sequential cold         1.152 ->     0.908 ms  1.27x
+holdout output-hole regression           bayazit     sequential prepared     0.475 ->     0.334 ms  1.42x
+holdout output-hole regression           hm          batch      cold         0.988 ->     0.799 ms  1.24x
+holdout output-hole regression           hm          batch      prepared     0.462 ->     0.308 ms  1.50x
+holdout output-hole regression           hm          tree       cold         1.034 ->     0.821 ms  1.26x
+holdout output-hole regression           hm          tree       prepared     0.542 ->     0.339 ms  1.60x
+holdout output-hole regression           hm          sequential cold         0.986 ->     0.825 ms  1.20x
+holdout output-hole regression           hm          sequential prepared     0.463 ->     0.321 ms  1.44x
+holdout output-hole regression           triangulate batch      cold         1.238 ->     0.899 ms  1.38x
+holdout output-hole regression           triangulate batch      prepared     0.667 ->     0.455 ms  1.47x
+holdout output-hole regression           triangulate tree       cold         1.378 ->     0.908 ms  1.52x
+holdout output-hole regression           triangulate tree       prepared     0.830 ->     0.523 ms  1.59x
+holdout output-hole regression           triangulate sequential cold         1.329 ->     0.988 ms  1.35x
+holdout output-hole regression           triangulate sequential prepared     0.751 ->     0.533 ms  1.41x
+holdout shifted radial pair              bayazit     batch      cold         3.555 ->     2.218 ms  1.60x
+holdout shifted radial pair              bayazit     batch      prepared     1.589 ->     1.139 ms  1.40x
+holdout shifted radial pair              bayazit     tree       cold         3.754 ->     2.221 ms  1.69x
+holdout shifted radial pair              bayazit     tree       prepared     1.864 ->     1.176 ms  1.58x
+holdout shifted radial pair              bayazit     sequential cold         3.468 ->     2.216 ms  1.57x
+holdout shifted radial pair              bayazit     sequential prepared     1.626 ->     1.187 ms  1.37x
+holdout shifted radial pair              hm          batch      cold         3.288 ->     2.451 ms  1.34x
+holdout shifted radial pair              hm          batch      prepared     1.990 ->     1.424 ms  1.40x
+holdout shifted radial pair              hm          tree       cold         3.685 ->     2.468 ms  1.49x
+holdout shifted radial pair              hm          tree       prepared     2.348 ->     1.445 ms  1.62x
+holdout shifted radial pair              hm          sequential cold         3.379 ->     2.587 ms  1.31x
+holdout shifted radial pair              hm          sequential prepared     2.078 ->     1.553 ms  1.34x
+holdout shifted radial pair              triangulate batch      cold         9.034 ->     6.444 ms  1.40x
+holdout shifted radial pair              triangulate batch      prepared     7.833 ->     5.688 ms  1.38x
+holdout shifted radial pair              triangulate tree       cold        11.387 ->     6.681 ms  1.70x
+holdout shifted radial pair              triangulate tree       prepared     9.941 ->     5.907 ms  1.68x
+holdout shifted radial pair              triangulate sequential cold         8.727 ->     6.218 ms  1.40x
+holdout shifted radial pair              triangulate sequential prepared     7.454 ->     5.480 ms  1.36x
+{
+  "comparisons": 54,
+  "geometry_agreement": 54,
+  "observed_faster": 54,
+  "min_ratio": 1.145536915504979,
+  "max_ratio": 1.806587518185279,
+  "median_ratio": 1.399528663641929
+}

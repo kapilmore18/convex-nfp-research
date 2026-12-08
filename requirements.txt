@@ -1,0 +1,3 @@
+# Base runtime: a prebuilt GEOS library is included in Shapely wheels.
+# NumPy is installed by pip as Shapely's runtime dependency.
+shapely==2.1.2

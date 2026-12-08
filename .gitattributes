@@ -1,0 +1,3 @@
+# Imported research files include byte-sensitive preservation tests.
+# Disable automatic line-ending conversion; this does not disable text diffs.
+* -text

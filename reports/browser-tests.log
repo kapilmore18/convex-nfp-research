@@ -1,0 +1,15 @@
+PASS Presets and algorithm menus load without an automatic computation
+PASS Explicit compute produces one request and restores controls
+PASS Backend diagnostics show checked-input reuse while still calculating a fresh NFP
+PASS Rotation invalidates stale metrics; B and its pieces use rotated coordinates
+PASS All nine independent shape generators are valid and do not calculate automatically
+PASS Custom drawing keeps a stable camera and closes correctly
+PASS Dragging a rotated B vertex edits the underlying shape and clears stale output
+127.0.0.1 - - [27/Sep/2026 02:37:47] "POST /api/nfp HTTP/1.1" 400 -
+PASS Crossed polygon is rejected with an inline error and recoverable controls
+PASS Output hole, pair-sum overlay, tree union and honestly labelled cache hit
+PASS JSON/PNG exports, JSON import and browser-storage error handling
+PASS Explicit three-method comparison shows geometric agreement
+PASS Explicit previous/enhanced comparison uses selected settings and disables result caches
+PASS UI fits a narrower display without horizontal page overflow
+PASS No uncaught JavaScript errors

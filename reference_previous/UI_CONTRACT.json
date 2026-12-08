@@ -1,0 +1,89 @@
+{
+  "style_sha256": "09a448e9799126af86b4ef09091e1337a43f3c1f83b9dd8aa382ec02e0163595",
+  "files": {
+    "static/extra.css": "dcb7e17627fd1e6a315172a9e29ac57dcfec31f236b54cd5df3ca4ed2cccf5e4",
+    "data/presets.json": "c8173df643dc21ea3dc898c873375e47da957796420f2b5ae85646c657ebc6c0",
+    "requirements.txt": "c01fe4a7ef0bb263ad9bd12477e6c2eeb3fc855a0f0439342794840d52b39fa8",
+    "requirements-windows.txt": "350d704497e247ebc313e4bbbf40e27094a28ee82665a2f6ddaf6f0230f6217f"
+  },
+  "menus": {
+    "decomposer": [
+      [
+        "bayazit",
+        "bayazit-style (reflex-resolving)"
+      ],
+      [
+        "hm",
+        "hertel\u2013mehlhorn-style"
+      ],
+      [
+        "triangulate",
+        "triangulation only"
+      ]
+    ],
+    "union": [
+      [
+        "clipper2",
+        "clipper2 (integer)"
+      ],
+      [
+        "geos",
+        "geos (double)"
+      ]
+    ],
+    "rotB": [
+      [
+        "0",
+        "0\u00b0"
+      ],
+      [
+        "1",
+        "90\u00b0"
+      ],
+      [
+        "2",
+        "180\u00b0"
+      ],
+      [
+        "3",
+        "270\u00b0"
+      ]
+    ],
+    "unionMode": [
+      [
+        "batch",
+        "batch (one Boolean union)"
+      ],
+      [
+        "tree",
+        "spatial tree (groups of 8)"
+      ],
+      [
+        "sequential",
+        "sequential (reference only)"
+      ]
+    ],
+    "scale": [
+      [
+        "100",
+        "100 \u00b7 step 0.01"
+      ],
+      [
+        "1000",
+        "1,000 \u00b7 step 0.001"
+      ],
+      [
+        "10000",
+        "10,000 \u00b7 step 0.0001"
+      ],
+      [
+        "100000",
+        "100,000 \u00b7 step 0.00001"
+      ],
+      [
+        "1000000",
+        "1,000,000 \u00b7 step 0.000001"
+      ]
+    ]
+  }
+}

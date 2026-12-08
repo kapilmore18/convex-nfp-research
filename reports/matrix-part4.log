@@ -1,0 +1,38 @@
+holdout radial 64 x 35                   bayazit     batch      cold        42.779 ->    26.990 ms  1.58x
+holdout radial 64 x 35                   bayazit     batch      prepared    24.998 ->    18.853 ms  1.33x
+holdout radial 64 x 35                   bayazit     tree       cold        52.218 ->    29.711 ms  1.76x
+holdout radial 64 x 35                   bayazit     tree       prepared    33.457 ->    21.547 ms  1.55x
+holdout radial 64 x 35                   hm          batch      cold        28.657 ->    21.544 ms  1.33x
+holdout radial 64 x 35                   hm          batch      prepared    24.247 ->    18.444 ms  1.31x
+holdout radial 64 x 35                   hm          tree       cold        36.477 ->    23.331 ms  1.56x
+holdout radial 64 x 35                   hm          tree       prepared    31.532 ->    20.134 ms  1.57x
+holdout radial 64 x 35                   triangulate batch      cold        90.946 ->    68.651 ms  1.32x
+holdout radial 64 x 35                   triangulate batch      prepared    86.739 ->    67.083 ms  1.29x
+holdout radial 64 x 35                   triangulate tree       cold       121.434 ->    73.973 ms  1.64x
+holdout radial 64 x 35                   triangulate tree       prepared   114.873 ->    71.836 ms  1.60x
+holdout 128-vertex x rectangle           bayazit     batch      cold       121.515 ->    34.791 ms  3.49x
+holdout 128-vertex x rectangle           bayazit     batch      prepared     3.383 ->     2.299 ms  1.47x
+holdout 128-vertex x rectangle           bayazit     tree       cold       122.032 ->    34.868 ms  3.50x
+holdout 128-vertex x rectangle           bayazit     tree       prepared     4.275 ->     2.456 ms  1.74x
+holdout 128-vertex x rectangle           bayazit     sequential cold       122.060 ->    35.744 ms  3.41x
+holdout 128-vertex x rectangle           bayazit     sequential prepared     4.488 ->     3.423 ms  1.31x
+holdout 128-vertex x rectangle           hm          batch      cold         9.338 ->     5.936 ms  1.57x
+holdout 128-vertex x rectangle           hm          batch      prepared     3.258 ->     2.149 ms  1.52x
+holdout 128-vertex x rectangle           hm          tree       cold        10.292 ->     6.153 ms  1.67x
+holdout 128-vertex x rectangle           hm          tree       prepared     4.081 ->     2.335 ms  1.75x
+holdout 128-vertex x rectangle           hm          sequential cold        10.999 ->     7.657 ms  1.44x
+holdout 128-vertex x rectangle           hm          sequential prepared     4.954 ->     3.885 ms  1.28x
+holdout 128-vertex x rectangle           triangulate batch      cold        11.209 ->     6.075 ms  1.85x
+holdout 128-vertex x rectangle           triangulate batch      prepared     5.162 ->     3.510 ms  1.47x
+holdout 128-vertex x rectangle           triangulate tree       cold        12.728 ->     6.273 ms  2.03x
+holdout 128-vertex x rectangle           triangulate tree       prepared     6.812 ->     3.777 ms  1.80x
+holdout 128-vertex x rectangle           triangulate sequential cold        13.877 ->     8.665 ms  1.60x
+holdout 128-vertex x rectangle           triangulate sequential prepared     7.745 ->     6.075 ms  1.27x
+{
+  "comparisons": 30,
+  "geometry_agreement": 30,
+  "observed_faster": 30,
+  "min_ratio": 1.2748535239627952,
+  "max_ratio": 3.499845832166885,
+  "median_ratio": 1.5696087361273217
+}
